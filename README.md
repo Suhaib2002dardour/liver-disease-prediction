@@ -81,4 +81,14 @@ Jordan University of Science and Technology (JUST)
 Artificial Intelligence & Machine Learning
 
 [GitHub Profile](https://github.com/Suhaib2002dardour)
+## How to Run
 
+1. Open the Kaggle competition:
+   https://www.kaggle.com/competitions/playground-series-s3e26
+2. Create a new Kaggle Notebook.
+3. Upload `cirrhosis.ipynb`.
+4. Add the competition dataset.
+5. Run all notebook cells.
+6. Review the classification metrics and prediction probabilities.
+
+The notebook is designed to run in the Kaggle environment.
